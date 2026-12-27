@@ -19,3 +19,11 @@
     hyphens: auto;
   }
 }
+
+/* Keep the heading, copy, and portrait visually connected on wide screens. */
+@media (min-width: 701px) {
+  .hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 2rem; }
+  .hero h1 { font-size: clamp(64px, 6vw, 88px); }
+  .hero .intro { max-width: 520px; }
+  .hero-image { justify-content: flex-start; }
+}
