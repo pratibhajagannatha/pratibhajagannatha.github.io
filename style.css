@@ -11,3 +11,11 @@
   .hero h1 { font-size: clamp(70px, 7.2vw, 105px); }
   .hero-image { height: 570px; }
 }
+
+/* Justify longer prose only where the column is wide enough. */
+@media (min-width: 701px) {
+  .intro, .about-copy p, .research-inner > div:last-child > p:not(.eyebrow), .projects-inner > div > p:not(.eyebrow) {
+    text-align: justify;
+    hyphens: auto;
+  }
+}
