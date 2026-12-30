@@ -27,3 +27,10 @@
   .hero .intro { max-width: 520px; }
   .hero-image { justify-content: flex-start; }
 }
+
+/* A brief eye blink, without moving the rest of the illustration. */
+.portrait-frame { position: relative; height: 100%; width: auto; display: inline-block; }
+.hero-image .portrait-frame img { display: block; height: 100%; width: auto; max-width: 100%; object-fit: contain; }
+.hero-image .portrait-frame .portrait-blink { position: absolute; inset: 0; clip-path: inset(11% 50% 86% 39%); opacity: 0; animation: portrait-blink 6s infinite; pointer-events: none; }
+@keyframes portrait-blink { 0%, 45%, 48%, 100% { opacity: 0; } 46%, 47% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .hero-image .portrait-frame .portrait-blink { animation: none; opacity: 0; } }
